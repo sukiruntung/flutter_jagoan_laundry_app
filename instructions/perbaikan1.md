@@ -1,0 +1,3 @@
+pelajari struktur kode dan design ui dari lib/presentation/home/pages/order_detail_page.dart
+
+dari halaman checkout ketika klik button lanjut maka akan diarahkan ke halaman OrderDetailPage dan masukan data dari checkout page ke OrderDetailPage, bila data yang diperlukan tidak dibawa, maka sesuaikan data nya supaya bisa melengkapi halaman order detail, jadi yang perlu di perbaiki adalah state di checkout supaya bisa dipakai untuk melengkapi halaman order detail.

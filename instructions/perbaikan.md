@@ -1,0 +1,2 @@
+lakukan perbaikan di halaman checkout:
+ketika klik tambah layanan, maka akan masuk ke halaman paket layanan, lalu ketika button salah satu layanan di klik, akan keluar dialog untuk memasukan angka,ketika angka di masukan dan klik lanjutkan, maka akan kembali ke halaman checkout dengan layanan yang sudah terpilih, dan data layanan yang di pilih akan di simpan di state untuk di bawa ke halaman payment.

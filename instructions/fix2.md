@@ -1,0 +1,1 @@
+di manajemen pesanan, ketika saya klik tab antrian, tab proses yang tadinya count 2 jadi 0, ketika saya klik tab proses, tab antrian jadi 0 dan proses jadi 2, tolong cek logic di tab antrian, proses, siap ambil dan selesai, supaya count nya sesuai dan konsisten.
